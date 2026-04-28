@@ -11,7 +11,7 @@ import type { NavKey } from './types/navigation';
 const navItems = [
   { key: 'dashboard', label: 'Dashboard', icon: BarChart3 },
   { key: 'products', label: 'Products', icon: Boxes },
-  { key: 'stock', label: 'Search', icon: PackageSearch },
+  { key: 'Stock', label: 'Stock', icon: PackageSearch },
   { key: 'profile', label: 'Profile', icon: UserRound },
 ] satisfies Array<{ key: NavKey; label: string; icon: React.ElementType }>;
 
@@ -25,7 +25,7 @@ function App() {
         <Header title={title} />
         {activePage === 'dashboard' && <Dashboard onNavigate={setActivePage} />}
         {activePage === 'products' && <Products />}
-        {activePage === 'stock' && <Stock />}
+        {activePage === 'Stock' && <Stock />}
         {activePage === 'profile' && <Profile />}
       </main>
     </div>

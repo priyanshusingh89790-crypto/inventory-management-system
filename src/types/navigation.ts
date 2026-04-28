@@ -1,1 +1,1 @@
-export type NavKey = 'dashboard' | 'products' | 'stock' | 'profile';
+export type NavKey = 'dashboard' | 'products' | 'Stock' | 'profile';
