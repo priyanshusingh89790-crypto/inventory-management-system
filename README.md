@@ -1,0 +1,16 @@
+# Inventory Management System
+
+Frontend-only inventory management app built with React, TypeScript, and Vite.
+
+## Run
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```

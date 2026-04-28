@@ -1,0 +1,78 @@
+import type { Product } from '../types/product';
+
+export const LOW_STOCK_LIMIT = 10;
+
+export const dummyProducts: Product[] = [
+  {
+    id: 'prd-1001',
+    name: 'Wireless Mouse',
+    category: 'Electronics',
+    price: 24.99,
+    quantity: 32,
+    sku: 'EL-MOU-1001',
+    updatedAt: '2026-04-21',
+  },
+  {
+    id: 'prd-1002',
+    name: 'USB-C Keyboard',
+    category: 'Electronics',
+    price: 54.5,
+    quantity: 14,
+    sku: 'EL-KEY-1002',
+    updatedAt: '2026-04-18',
+  },
+  {
+    id: 'prd-1003',
+    name: 'A4 Copy Paper',
+    category: 'Office',
+    price: 7.25,
+    quantity: 8,
+    sku: 'OF-PAP-1003',
+    updatedAt: '2026-04-16',
+  },
+  {
+    id: 'prd-1004',
+    name: 'Desk Organizer',
+    category: 'Office',
+    price: 16.75,
+    quantity: 21,
+    sku: 'OF-ORG-1004',
+    updatedAt: '2026-04-20',
+  },
+  {
+    id: 'prd-1005',
+    name: 'Packaging Tape',
+    category: 'Packaging',
+    price: 3.9,
+    quantity: 5,
+    sku: 'PK-TAP-1005',
+    updatedAt: '2026-04-15',
+  },
+  {
+    id: 'prd-1006',
+    name: 'Shipping Labels',
+    category: 'Packaging',
+    price: 11.2,
+    quantity: 44,
+    sku: 'PK-LBL-1006',
+    updatedAt: '2026-04-22',
+  },
+  {
+    id: 'prd-1007',
+    name: 'Cotton T-Shirt',
+    category: 'Apparel',
+    price: 19,
+    quantity: 17,
+    sku: 'AP-TSH-1007',
+    updatedAt: '2026-04-19',
+  },
+  {
+    id: 'prd-1008',
+    name: 'Safety Gloves',
+    category: 'Supplies',
+    price: 8.4,
+    quantity: 6,
+    sku: 'SP-GLV-1008',
+    updatedAt: '2026-04-14',
+  },
+];
